@@ -8,7 +8,7 @@
 
 * [[3章 はじめてのFPGA|FirstFPGA]]
 * [[5章 順序回路|SeqCircute]]
-* [[6章 RISC-V入門]]
+* [[6章 RISC-V入門|IntroductionRISCV]]
 
 ## 補足説明
 
