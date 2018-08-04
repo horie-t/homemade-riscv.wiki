@@ -13,3 +13,8 @@
 ## 補足説明
 
 現在のところ、ありません。
+
+## RISC-V関連情報
+
+* [[RISC-V仕様書|https://riscv.org/specifications/]]  
+途中まで、[[和訳|https://github.com/shibatchii/RISC-V]]されている方がいらっしゃいました。
