@@ -34,7 +34,7 @@ sudo apt-get install autoconf automake autotools-dev curl libmpc-dev libmpfr-dev
 git clone https://github.com/riscv/riscv-tools.git
 cd riscv-tools/
 git submodule update --init --recursive
-export RISCV=/usr/local/share
+export RISCV=/usr/local/share/riscv
 sudo -E ./build.sh
 ```
 
