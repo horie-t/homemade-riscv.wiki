@@ -7,7 +7,7 @@
 ```bash
 sudo apt-get install ckermit
 ```
-~/.kermitrc ファイルを作成し、以下の内容を記述します。
+~/.kermrc ファイルを作成し、以下の内容を記述します。
 
 ```bash
 set line /dev/ttyUSB1
