@@ -19,3 +19,6 @@
 * [[RISC-V仕様書|https://riscv.org/specifications/]]  
 Volume Iを、[[和訳|https://github.com/shibatchii/RISC-V]]されている方がいらっしゃいました。  
 Volume IIを途中まで、筆者の方で[[和訳|https://github.com/horie-t/riscv-isa-manual]]しています。
+
+* [[RISC-VのLSIチップの製造について|RISCVChip]]  
+FPGAではなくて、LSIチップを作りたくなった場合について
